@@ -25,12 +25,17 @@ His likely source is Doresse's French translation (1959): Shadid uses Doresse's 
 - 8 «من دون تردّد», «ممتازة», «ثم قال»: Doresse "without hesitating", "excellent", "Then he says" (see Saying 8).
 - 9هـ «ممتازاً»: Doresse "excellent" again (see Saying 9).
 - 11 (Shadid ١١–١٢): «لكن الذين هم أموات», «اليوم، تأكلون أشياء ميتة», «[لكن]» and the reordered «اثنين … وأنتم واحد» all follow Doresse's English (see Saying 11).
+- 27 (Shadid ٣٢): «السبت [الحقيقي]»: Doresse "the <true> Sabbath", with the same bracketed addition (see Saying 27).
+- 28 (Shadid ٣٣): «إنما ليأتِ أحدٌ ما ويقوّمهم!» for "but now they are drunk", plus «لأنهم أتوا … لا يزالون يسعون» and «حين يكونون قد غفوا»: all as in Doresse's English (see Saying 28).
+- 29 (Shadid ٣٤): «نتج … [نتجت]», «معجزة معجزة», «أما أنا(؟)» and the lacuna «الـ [... ... من]»: all as in Doresse's English, including his "(?)" and his reading of the damaged text (see Saying 29).
+- 30 (Shadid ٣٥): the bracketed «[بالأحرى]» and the closing «!»: Doresse "<else>" and "!" (see Saying 30).
 - 31 (Shadid ٣٦): «في مدينته» ("in his city") for ϯⲙⲉ ("village"): Doresse "in his (own) city" (see Saying 31).
 - 32 (Shadid ٣٧): «وقوية» and the closing «!»: Doresse "and which is strong" and "!" (see Saying 32).
 - 33 (Shadid ٣٨): «بأذنك، وبالأذن الأخرى» and «أو يضعه»: Doresse "with thine ear, and the other ear" and "or in a hidden place" (see Saying 33).
 - 34 (Shadid ٣٩): «أعمى آخر»: Doresse "another blind man" (see Saying 34).
 - 37 (Shadid ٤٢): «[تصبحون] أبناء مَنْ هو حيّ», «ولا تعودون تخشون», «تخلعون», «عند أقدامكم» and «قال له»: all as in Doresse's English (see Saying 37).
 - 38 (Shadid ٤٣): «لكنكم لم تحصلوا على آخر» and «تبحثون فيها … تجدونني فيها»: Doresse "but you could not find anyone else" and "when … and when" (see Saying 38).
+- 39 (Shadid ٤٤): «حذرين» ("prudent"), «ولم يدعوا، كذلك» ("and neither have they permitted") and the closing «!»: as in Doresse's English (see Saying 39).
 - 35 (Shadid ٤٠): «ويعتدي عليه» and the bracketed «[فقط]»: Doresse "do him violence" and "<only>" (see Saying 35).
 - 36 (Shadid ٤١): «لا تهتمّوا … بما ستلبسون» follows Van Dyck's Matthew 6:25 rather than Doresse (see Saying 36).
 
@@ -265,6 +270,89 @@ Like Doresse, he splits the saying in two, starting ١٢ at 11د.
 
 - **11ب:** «لن يحيَوا» is future; ⲥⲉⲟⲛϩ ⲁⲛ is present ("are not alive"). Doresse also has "will not live".
 
+## Saying 27
+
+Shadid's ٣٢ (scan 180, printed page 179).
+
+### Evidence for Doresse
+
+- **27ب:** «إنْ لم تقيموا من السبت السبت [الحقيقي]» ("if you do not make of the Sabbath the [true] Sabbath").
+  Doresse has "If you do not make the Sabbath the <true> Sabbath", with the same supplied word in brackets.
+  The Coptic ⲉⲓⲣⲉ ⲙ̄ⲡⲥⲁⲃⲃⲁⲧⲟⲛ ⲛ̄ⲥⲁⲃⲃⲁⲧⲟⲛ ("make the Sabbath (as) a Sabbath") has no "true".
+- **27ب:** «تقيموا من السبت السبت» reads like a calque of French *faire du sabbat le sabbat* ("make of the Sabbath the Sabbath"); Doresse's English has no "of". To check against the French.
+
+### Other readings
+
+- **27أ:** «تصوموا في العالم» ("fast in the world") for ⲛⲏⲥⲧⲉⲩⲉ ⲉⲡⲕⲟⲥⲙⲟⲥ ("fast from/toward the world"); Doresse has "fast from the world".
+- **27أ:** «الملكوت» for ⲧⲙⲛ̄ⲧⲉⲣⲟ, where this translation has «المملكة».
+- **27أ:** like the Coptic and Doresse, Shadid has no «قال يسوع» here.
+
+## Saying 28
+
+Shadid's ٣٣ (scan 180, printed page 179).
+
+### Textual reading
+
+- **28هـ:** «إنما ليأتِ أحدٌ ما ويقوّمهم!» ("but let someone come and set them right!").
+  Doresse has "But let someone come who will correct them!".
+  The Coptic is ⲡⲗⲏⲛ ⲧⲉⲛⲟⲩ ⲥⲉⲧⲟϩⲉ ("but now they are drunk"), which repeats ⲧⲁϩⲉ from 28ب.
+  So Shadid copies Doresse's early reading of the line, as in sayings 29 and 37.
+
+### Evidence for Doresse
+
+- **28د:** «لأنهم أتوا إلى العالم فارغين، لا يزالون يسعون إلى الخروج من العالم فارغين» ("because they came into the world empty, they still seek to leave the world empty").
+  Doresse has "because they have come into the world empty, <that is why> they seek still to go out from the world empty": the same causal reading, without his bracketed addition.
+  In the Coptic, ϫⲉ after ⲥⲉⲛⲁⲩ ⲉⲃⲟⲗ ⲁⲛ is "that", the object of "they do not see", and ⲉⲩϣⲓⲛⲉ starts a new clause.
+- **28و:** «حين يكونون قد غفوا، يندمون» ("when they have dozed off, they will repent"). Doresse has "when they have slept off their wine".
+  The Coptic ⲛⲉϩ ⲡⲟⲩⲏⲣⲡ is "shake off their wine"; Shadid keeps Doresse's sleep and drops the wine.
+- **28ب:** «وبالجسد، ظهرت لهؤلاء» puts "in the flesh" first, as Doresse does ("and in the flesh I manifested myself to them").
+
+### Other readings
+
+- **28د:** «وحزنت نفسي» ("my soul grieved") for ϯⲧⲕⲁⲥ ("is pained"); Doresse has "was afflicted".
+- **28د:** «ولا يرون» drops ⲉⲃⲟⲗ, as Doresse does ("do not see").
+- **28ج:** «ظمآن» for ⲉϥⲟⲃⲉ ("thirsty"), with «بينهم» for ⲛ̄ϩⲏⲧⲟⲩ ("among them").
+
+## Saying 29
+
+Shadid's ٣٤ (scans 180–181, printed pages 179–180).
+
+### Textual reading
+
+- **29ج:** «فأعجب لذلك لأن الـ [... ... من] تلك الثروة العظيمة لبث في هذا الفقر» ("I marvel at that because the [... of] that great wealth has dwelt in this poverty").
+  Doresse has "I marvel at that because the [. .. of] this (?) great wealth has dwelt in this poverty", with the same gap.
+  SCRIPTORIUM restores the damaged word as ϫⲉⲡⲱ[ⲥ], "how", which leaves no gap: "I marvel at this, how this great wealth has made its home in this poverty".
+  So Shadid copies Doresse's early reading of the lacuna, as in saying 37.
+
+### Evidence for Doresse
+
+- **29ج:** «أما أنا(؟)» ("as for me (?)") copies Doresse's own uncertainty mark: "But for myself (?)".
+  The Coptic is ⲁⲗⲗⲁ ⲁⲛⲟⲕ ("but I"), with nothing doubtful.
+- **29أ–ب:** «نتج» ("was produced") and the bracketed «[نتجت]»; Doresse has "was produced" and "<was produced>". The Coptic ϣⲱⲡⲉ is "come into being", stated only once.
+- **29أ–ب:** «معجزة» and «معجزة معجزة» ("a miracle", "a miracle of a miracle"); Doresse has "a miracle" and "a miracle of a miracle". The Coptic ϣⲡⲏⲣⲉ is "wonder", the noun of the verb in 2ج.
+
+### Other readings
+
+- **29ب:** Shadid has «الجسد» in both halves; the Coptic has ⲥⲁⲣⲝ ("flesh") in 29أ and ⲥⲱⲙⲁ ("body") in 29ب, as Doresse's English does ("flesh", "body"). This translation keeps them apart («الجسد», «البدن»).
+
+## Saying 30
+
+Shadid's ٣٥ (scan 181, printed page 180).
+
+### Evidence for Doresse
+
+- **30ب:** «أو [بالأحرى] واحد» ("or [rather] one"), with a bracketed addition; Doresse has "or <else> one", also marked as an addition. The Coptic is just ⲏ ⲟⲩⲁ ("or one").
+- **30ب:** the saying ends with «!», as Doresse's does.
+
+### Closer to the Coptic
+
+- **30أ:** «هم آلهة» keeps the repeated noun of ϩⲛ̄ⲛⲟⲩⲧⲉ ⲛⲉ ("they are gods"), as Doresse does and as this translation now does.
+- **30ب:** «أنا معه» keeps the singular "with him" of ⲛⲙ̄ⲙⲁϥ, as Doresse does and as this translation now does.
+
+### Other readings
+
+- **30أ–ب:** «حيث» ("where") for ⲡⲙⲁ ("the place"), like Doresse's "where"; this translation keeps «المكان الذي».
+
 ## Saying 31
 
 Shadid's ٣٦ (scan 181, printed page 180).
@@ -435,7 +523,31 @@ Shadid's ٤٣ (scan 182, printed page 181).
 
 - **38د:** «ولا تجدونني» is present; ⲧⲉⲧⲛⲁϩⲉ ⲁⲛ is future ("you will not find"), as in this translation's «ولن تجدوني».
 
+## Saying 39
+
+Shadid's ٤٤ (scan 182, printed page 181).
+
+### Evidence for Doresse
+
+- **39هـ:** «حذرين كالحيّات» ("prudent as serpents"); Doresse has "prudent as serpents". Van Dyck (Matthew 10:16) has «حكماء».
+- **39ج–د:** «إنهم لم يدخلوا ولم يدعوا، كذلك، الذين يريدون الدخول» ("they did not enter, and likewise did not let those who wish to enter"); Doresse has "they have not entered, and neither have they permitted entry to those who wished to enter".
+- **39ب:** «وخبّأوها:» ends with a colon, as Doresse's "hidden them:" does.
+- **39هـ:** the saying ends with «!», as Doresse's does.
+
+### Harmonization with the Arabic Bible
+
+- **39أ, 39هـ:** «الفريسيين والكتبة», «كالحيّات» and «وبسطاء كالحمام» are Van Dyck's wording (Doresse also has "simple as doves").
+  This translation adopted the same Van Dyck words, plus «حكماء» for ⲫⲣⲟⲛⲓⲙⲟⲥ.
+
+### Interpretive additions
+
+- **39د:** «[يدخلون]» in brackets supplies the object of «يدعوا» ("let [them enter]"). Doresse's English has "permitted entry", without brackets; his French may have a bracketed word here.
+
+### Other readings
+
+- **39أ:** «مفاتيح العلم» for ⲛ̄ϣⲁϣⲧ ⲛ̄ⲧⲅⲛⲱⲥⲓⲥ; Doresse "keys of knowledge". This translation uses Van Dyck's «المعرفة» (Luke 11:52).
+
 ## To do
 
-- Borrow Doresse's French (1959) on archive.org and check: saying 54 as his 59; 3أ «يستميلونكم»; 3د «يعرفونكم»; 3هـ «عُري»; 4أ «المثقل بالأيام» and «يتأخر»; 4ب «فسوف يبدو أن»; 2ج «العالم»; 7 «ملعون» and «بحيث»; 8 ⲭⲱⲣⲓⲥ ϩⲓⲥⲉ («من دون تردّد»), ⲉⲛⲁⲛⲟⲩϥ («ممتازة») and ⲣ̄ⲣⲙⲛ̄ϩⲏⲧ («حكيماً»); 9 whether the French has the thorns sentence (the English does) and how it renders ⲉϩⲣⲁⲓ̈ ⲉⲧⲡⲉ.
+- Borrow Doresse's French (1959) on archive.org and check: saying 54 as his 59; 3أ «يستميلونكم»; 3د «يعرفونكم»; 3هـ «عُري»; 4أ «المثقل بالأيام» and «يتأخر»; 4ب «فسوف يبدو أن»; 2ج «العالم»; 7 «ملعون» and «بحيث»; 8 ⲭⲱⲣⲓⲥ ϩⲓⲥⲉ («من دون تردّد»), ⲉⲛⲁⲛⲟⲩϥ («ممتازة») and ⲣ̄ⲣⲙⲛ̄ϩⲏⲧ («حكيماً»); 9 whether the French has the thorns sentence (the English does) and how it renders ⲉϩⲣⲁⲓ̈ ⲉⲧⲡⲉ; 27 whether the French has *faire du sabbat le [vrai] sabbat* («تقيموا من السبت») and *jeûner au monde* («في العالم»); 39 whether the French brackets the word supplied in «[يدخلون]».
 - If the French does not settle it, check Ménard (1975), Leloup (1986), and the 1959 English edition by Guillaumont et al., especially at «عُري» (3هـ), «فيه» (3أ–ب), «يستميلونكم» (3أ) and «فسوف يبدو أن» (4ب).
