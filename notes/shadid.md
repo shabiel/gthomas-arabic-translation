@@ -25,6 +25,8 @@ His likely source is Doresse's French translation (1959): Shadid uses Doresse's 
 - 8 «من دون تردّد», «ممتازة», «ثم قال»: Doresse "without hesitating", "excellent", "Then he says" (see Saying 8).
 - 9هـ «ممتازاً»: Doresse "excellent" again (see Saying 9).
 - 11 (Shadid ١١–١٢): «لكن الذين هم أموات», «اليوم، تأكلون أشياء ميتة», «[لكن]» and the reordered «اثنين … وأنتم واحد» all follow Doresse's English (see Saying 11).
+- 12 (Shadid ١٣): «[إذاك] الأكبر», «حيثما تذهبون» and «السماء كما الأرض»: Doresse "(then) be the great(est)", "Wherever you go" and "heaven as well as earth" (see Saying 12).
+- 13 (Shadid ١٤): «النبع الفوّار الذي فيّ والذي…», «رجلاً حكيماً وفيلسوفاً» and «ثم … وتنحّى جانباً»: Doresse "which is mine and which…", "a wise man and a philosopher" and "Then he took him aside" (see Saying 13).
 - 27 (Shadid ٣٢): «السبت [الحقيقي]»: Doresse "the <true> Sabbath", with the same bracketed addition (see Saying 27).
 - 28 (Shadid ٣٣): «إنما ليأتِ أحدٌ ما ويقوّمهم!» for "but now they are drunk", plus «لأنهم أتوا … لا يزالون يسعون» and «حين يكونون قد غفوا»: all as in Doresse's English (see Saying 28).
 - 29 (Shadid ٣٤): «نتج … [نتجت]», «معجزة معجزة», «أما أنا(؟)» and the lacuna «الـ [... ... من]»: all as in Doresse's English, including his "(?)" and his reading of the damaged text (see Saying 29).
@@ -269,6 +271,59 @@ Like Doresse, he splits the saying in two, starting ١٢ at 11د.
 ### Departures from the Coptic
 
 - **11ب:** «لن يحيَوا» is future; ⲥⲉⲟⲛϩ ⲁⲛ is present ("are not alive"). Doresse also has "will not live".
+
+## Saying 12
+
+Shadid's ١٣ (scan 177, printed page 176); Doresse's 13.
+
+### Evidence for Doresse
+
+- **12ب:** «مَن فوقنا يكون [إذاك] الأكبر؟» ("who over us will [then] be the greatest?").
+  Doresse has "who will (then) be the great(est) over us?", marking both "then" and "-est" as additions.
+  Shadid keeps the bracketed «[إذاك]» and turns "great(est)" into «الأكبر».
+  The Coptic ⲛⲓⲙ ⲡⲉ ⲉⲧⲛⲁⲣ̄ⲛⲟϭ ⲉϩⲣⲁⲓ̈ ⲉϫⲱⲛ is "who is it who will become great over us", with no "then" and no superlative.
+- **12ج:** «حيثما تذهبون» ("wherever you go"); Doresse has "Wherever you go".
+  The Coptic ⲡⲙⲁ ⲛ̄ⲧⲁⲧⲉⲧⲛ̄ⲉⲓ ⲙ̄ⲙⲁⲩ is "the place you have come to"; Lambdin has "Wherever you are", Guillaumont *Au point où vous en serez*.
+- **12ج:** «السماء كما الأرض» ("heaven as well as earth"); Doresse has "heaven as well as earth".
+  The Coptic ⲧⲡⲉ ⲙⲛ̄ⲡⲕⲁϩ is just "heaven and earth".
+- **12ج:** «صُنعت» ("were made") for ϣⲱⲡⲉ ("came into being"); Doresse has "was produced".
+- **12أ:** «ستغادرنا» ("you will leave us"); Doresse has "Thou wilt leave us". Weak on its own, since ⲃⲱⲕ ⲛ̄ⲧⲟⲟⲧⲛ̄ is "go from us".
+
+### Other readings
+
+- **12ج:** «تمضون إلى يعقوب البار» ("you will go on to James the Just"); Doresse has "you will turn to James the Just".
+  ⲇⲓⲕⲁⲓⲟⲥ is «البار» in Arabic Christian usage, which this translation also uses.
+- **12ج:** Guillaumont reads the last clause differently: *ce qui est du ciel et de la terre lui revient* ("what is of heaven and earth belongs to him").
+  Shadid, Doresse and Lambdin all have "for whose sake heaven and earth came to be".
+- A footnote describes James as head of the Jerusalem church, with an important role in Gnostic tradition.
+
+## Saying 13
+
+Shadid's ١٤ (scan 177, printed page 176); Doresse's 14.
+The OCR text is garbled in 13ب–د (Peter's answer, the start of Matthew's, and Thomas's); check the page image.
+
+### Evidence for Doresse
+
+- **13هـ:** «من النبع الفوّار الذي فيّ والذي…» ("from the bubbling spring which is in me and which…") has two relative clauses.
+  Doresse has "the bubbling spring which is mine and which I sent forth", also two.
+  The Coptic has one: ⲧⲁⲉⲓ ⲁⲛⲟⲕ⳿ ⲛ̄ⲧⲁⲉⲓϣⲓⲧⲥ︥ ("this one which I myself measured out"); Guillaumont *que moi, j'ai mesurée*.
+- **13ج:** «رجلاً حكيماً وفيلسوفاً» ("a wise man and a philosopher"); Doresse has "a wise man and a philosopher", in that order and with "and".
+  The Coptic is ⲛ̄ⲟⲩⲣⲱⲙⲉ ⲙ̄ⲫⲓⲗⲟⲥⲟⲫⲟⲥ ⲛ̄ⲣⲛ̄ⲛ̄ϩⲏⲧ⳿ ("a philosopher man, wise"), as in Guillaumont (*un philosophe sage*).
+- **13و:** «ثم أمسك به وتنحّى جانباً» ("then he took hold of him and stepped aside"); Doresse has "Then he took him aside".
+  The Coptic has ⲁⲩⲱ ("and") and ⲁϥⲁⲛⲁⲭⲱⲣⲉⲓ ("he withdrew"), as in Guillaumont (*Et il le prit, il se retira*).
+- **13ح:** the saying ends with «!», as Doresse's does ("consume you!").
+
+### Closer to the Coptic than Doresse's English
+
+- **13هـ:** «لست معلّمك» ("I am not your master"); Doresse has "I am no longer thy master". The Coptic ⲁⲛⲟⲕ⳿ ⲡⲉⲕ⳿ⲥⲁϩ ⲁⲛ has no "longer", nor does Guillaumont.
+- **13د:** «إطلاقاً» ("at all") for ϩⲟⲗⲱⲥ, as in Guillaumont (*absolument*); Doresse's English ("my tongue cannot find words") has nothing for it.
+  May reflect Doresse's French; to check.
+
+### Other readings
+
+- **13ز:** «وعندما عاد توما نحو رفاقه» ("returned"); Doresse "came back", Guillaumont *revint*. The Coptic ⲉⲓ is "came".
+- **13ح:** «تتناولون حجارةً وتقذفونني بها» ("take up stones and pelt me with them"); Doresse "take up stones and throw them at me".
+- **13ح:** «واحدة من الكلمات»: Doresse has "<a single> one", with brackets; the OCR is garbled here, so check whether Shadid brackets it too.
 
 ## Saying 27
 
