@@ -27,6 +27,9 @@ His likely source is Doresse's French translation (1959): Shadid uses Doresse's 
 - 11 (Shadid ١١–١٢): «لكن الذين هم أموات», «اليوم، تأكلون أشياء ميتة», «[لكن]» and the reordered «اثنين … وأنتم واحد» all follow Doresse's English (see Saying 11).
 - 12 (Shadid ١٣): «[إذاك] الأكبر», «حيثما تذهبون» and «السماء كما الأرض»: Doresse "(then) be the great(est)", "Wherever you go" and "heaven as well as earth" (see Saying 12).
 - 13 (Shadid ١٤): «النبع الفوّار الذي فيّ والذي…», «رجلاً حكيماً وفيلسوفاً» and «ثم … وتنحّى جانباً»: Doresse "which is mine and which…", "a wise man and a philosopher" and "Then he took him aside" (see Saying 13).
+- 24 (Shadid ٢٩): «قال له», «إذا وُجِدَ نورٌ», «مخلوق نوراني», «إذاك» and the bracketed «[لأنه]»: all as in Doresse's English (see Saying 24).
+- 25 (Shadid ٣٠): «إسهرْ عليه»: Doresse "watch over him", the same verb as 10ب (see Saying 25).
+- 26 (Shadid ٣١): «لا تراها!» and the repeated «العارضة التي في عينك» in 26ج: Doresse "thou seest not!" and "the beam that is in thine own eye" (see Saying 26).
 - 27 (Shadid ٣٢): «السبت [الحقيقي]»: Doresse "the <true> Sabbath", with the same bracketed addition (see Saying 27).
 - 28 (Shadid ٣٣): «إنما ليأتِ أحدٌ ما ويقوّمهم!» for "but now they are drunk", plus «لأنهم أتوا … لا يزالون يسعون» and «حين يكونون قد غفوا»: all as in Doresse's English (see Saying 28).
 - 29 (Shadid ٣٤): «نتج … [نتجت]», «معجزة معجزة», «أما أنا(؟)» and the lacuna «الـ [... ... من]»: all as in Doresse's English, including his "(?)" and his reading of the damaged text (see Saying 29).
@@ -325,6 +328,55 @@ The OCR text is garbled in 13ب–د (Peter's answer, the start of Matthew's, an
 - **13ح:** «تتناولون حجارةً وتقذفونني بها» ("take up stones and pelt me with them"); Doresse "take up stones and throw them at me".
 - **13ح:** «واحدة من الكلمات»: Doresse has "<a single> one", with brackets; the OCR is garbled here, so check whether Shadid brackets it too.
 
+## Saying 24
+
+Shadid's ٢٩ (scan 180, printed page 179).
+
+### Evidence for Doresse
+
+- **24ج:** «إذا وُجِدَ نورٌ داخل مخلوق نوراني» ("if light is found inside a luminous creature"). Doresse has "If a light exists inside a luminous one".
+  The Coptic ⲟⲩⲛ̄ⲟⲩⲟⲉⲓⲛ ϣⲟⲟⲡ ⲙ̄ⲫⲟⲩⲛ ⲛ̄ⲛⲟⲩⲣ̄ⲙ̄ⲟⲩⲟⲉⲓⲛ is a plain statement ("there is light inside a man of light"), with no "if", and ⲣⲙ̄ⲟⲩⲟⲉⲓⲛ is ⲣⲱⲙⲉ ("man") + ⲟⲩⲟⲉⲓⲛ ("light").
+- **24د:** «إذاك ينير العالم بأسره» ("then it lights the whole world"); Doresse has "then it gives light to the whole world". The Coptic has ⲁⲩⲱ ("and").
+- **24د:** «(فذلك[ لأنه] ظلمة» ("that is [because it is] darkness") brackets an addition, as Doresse does ("<it means that it is> a darkness"). The brackets are misprinted in Shadid.
+- **24أ:** «قال له تلاميذه» ("his disciples said to him"); Doresse has "say to him". The Coptic ⲡⲉϫⲉ ⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ has no "to him".
+- **24أ–ب:** «في شأنه!» and «فليسمعْ!» end with exclamation marks, as in Doresse ("about it!", "let him hear!").
+
+### Other readings
+
+- **24أ:** «أن نسأل في شأنه» ("that we ask about it") for ⲉⲧⲣⲛ̄ϣⲓⲛⲉ ⲛ̄ⲥⲱϥ ("that we seek it"). Doresse's English has "we must know about it". «نسأل» is closer to ϣⲓⲛⲉ, which can also mean "ask", so the French may differ here. To check.
+- **24أ:** «أعلِمْنا بالمكان» ("inform us of the place") for ⲙⲁⲧⲥⲉⲃⲟⲛ ("teach us"); Doresse has "Instruct us".
+- **24ب:** «مَنْ له أذنان فليسمعْ» is the Van Dyck formula, as in 8د.
+
+## Saying 25
+
+Shadid's ٣٠ (scan 180, printed page 179).
+
+### Evidence for Doresse
+
+- **25ب:** «إسهرْ عليه» ("keep watch over him") for ⲉⲣⲓⲧⲏⲣⲉⲓ ⲙ̄ⲙⲟϥ ("keep/guard him"); Doresse has "watch over him". Shadid used the same verb for Doresse's "I watch over it" in 10ب. Weak on its own, since «سهر على» is a natural choice.
+
+### Other readings
+
+- **25ب:** «كما [على] بؤبؤ عينك» ("as [over] the pupil of your eye") brackets a supplied preposition. Doresse's English has no bracket here ("like the apple of thine eye"), so the bracket may come from the French. To check.
+- **25أ:** «كنفسك» for ⲛ̄ⲑⲉ ⲛ̄ⲧⲉⲕⲯⲩⲭⲏ; Doresse has "like thy soul". «نفس» covers both "soul" and "self", as in this translation.
+- **25ب:** «بؤبؤ» for ⲧⲉⲗⲟⲩ ("pupil"), the same word as this translation.
+
+## Saying 26
+
+Shadid's ٣١ (scan 180, printed page 179).
+
+### Evidence for Doresse
+
+- **26ب:** «لا تراها!» ends with an exclamation mark, as does Doresse ("thou seest not!"). The Coptic has no mark there.
+- **26ج:** «عندما تطرح العارضة التي في عينك» ("when you cast out the beam that is in your eye") repeats the relative clause of 26ب. Doresse has "the beam that is in thine own eye"; the Coptic has only ⲡⲥⲟⲉⲓ ⲉⲃⲟⲗ ϩⲙ̄ⲡⲉⲕⲃⲁⲗ ("the beam out of your eye").
+
+### Other readings
+
+- **26ب–ج:** «العارضة» for ⲥⲟⲉⲓ, not Van Dyck's «الخشبة» (Matthew 7:3), which this translation uses; «القشّة» for ϫⲏ matches this translation.
+- **26ج:** «عندها» ("then") for ⲧⲟⲧⲉ; Doresse has "then".
+- **26ج:** «ترى بها لتطرح» ("you will see with it to cast out") adds «بها», which is in neither the Coptic nor Doresse; ⲛⲁⲩ ⲉⲃⲟⲗ ("see clearly") is not rendered.
+- **26ج:** «خارج عين أخيك» ("out of your brother's eye") renders ⲉⲃⲟⲗ ϩⲙ̄ ("out of") more closely than Doresse's "from".
+
 ## Saying 27
 
 Shadid's ٣٢ (scan 180, printed page 179).
@@ -604,5 +656,5 @@ Shadid's ٤٤ (scan 182, printed page 181).
 
 ## To do
 
-- Borrow Doresse's French (1959) on archive.org and check: saying 54 as his 59; 3أ «يستميلونكم»; 3د «يعرفونكم»; 3هـ «عُري»; 4أ «المثقل بالأيام» and «يتأخر»; 4ب «فسوف يبدو أن»; 2ج «العالم»; 7 «ملعون» and «بحيث»; 8 ⲭⲱⲣⲓⲥ ϩⲓⲥⲉ («من دون تردّد»), ⲉⲛⲁⲛⲟⲩϥ («ممتازة») and ⲣ̄ⲣⲙⲛ̄ϩⲏⲧ («حكيماً»); 9 whether the French has the thorns sentence (the English does) and how it renders ⲉϩⲣⲁⲓ̈ ⲉⲧⲡⲉ; 27 whether the French has *faire du sabbat le [vrai] sabbat* («تقيموا من السبت») and *jeûner au monde* («في العالم»); 39 whether the French brackets the word supplied in «[يدخلون]».
+- Borrow Doresse's French (1959) on archive.org and check: saying 54 as his 59; 3أ «يستميلونكم»; 3د «يعرفونكم»; 3هـ «عُري»; 4أ «المثقل بالأيام» and «يتأخر»; 4ب «فسوف يبدو أن»; 2ج «العالم»; 7 «ملعون» and «بحيث»; 8 ⲭⲱⲣⲓⲥ ϩⲓⲥⲉ («من دون تردّد»), ⲉⲛⲁⲛⲟⲩϥ («ممتازة») and ⲣ̄ⲣⲙⲛ̄ϩⲏⲧ («حكيماً»); 9 whether the French has the thorns sentence (the English does) and how it renders ⲉϩⲣⲁⲓ̈ ⲉⲧⲡⲉ; 24 whether the French has "ask" or "know" for ϣⲓⲛⲉ («أن نسأل في شأنه»); 25 whether the French brackets the preposition in «كما [على] بؤبؤ عينك»; 27 whether the French has *faire du sabbat le [vrai] sabbat* («تقيموا من السبت») and *jeûner au monde* («في العالم»); 39 whether the French brackets the word supplied in «[يدخلون]».
 - If the French does not settle it, check Ménard (1975), Leloup (1986), and the 1959 English edition by Guillaumont et al., especially at «عُري» (3هـ), «فيه» (3أ–ب), «يستميلونكم» (3أ) and «فسوف يبدو أن» (4ب).
