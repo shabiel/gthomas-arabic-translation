@@ -41,6 +41,9 @@ His likely source is Doresse's French translation (1959): Shadid uses Doresse's 
 - 37 (Shadid ٤٢): «[تصبحون] أبناء مَنْ هو حيّ», «ولا تعودون تخشون», «تخلعون», «عند أقدامكم» and «قال له»: all as in Doresse's English (see Saying 37).
 - 38 (Shadid ٤٣): «لكنكم لم تحصلوا على آخر» and «تبحثون فيها … تجدونني فيها»: Doresse "but you could not find anyone else" and "when … and when" (see Saying 38).
 - 39 (Shadid ٤٤): «حذرين» ("prudent"), «ولم يدعوا، كذلك» ("and neither have they permitted") and the closing «!»: as in Doresse's English (see Saying 39).
+- 40 (Shadid ٤٥): «ولم تتقوَّ:» ("it did not grow strong:"), past tense and colon included: Doresse "It did not grow strong:" (see Saying 40).
+- 41 (Shadid ٤٦): the bracketed «[حتى]», «لكن» and the closing «!»: Doresse "<even>", "But" and "!" (see Saying 41).
+- 42 (Shadid ٤٧): the bracketed «[مثل]» and the closing «!»: Doresse "<as>" and "!" (see Saying 42).
 - 35 (Shadid ٤٠): «ويعتدي عليه» and the bracketed «[فقط]»: Doresse "do him violence" and "<only>" (see Saying 35).
 - 36 (Shadid ٤١): «لا تهتمّوا … بما ستلبسون» follows Van Dyck's Matthew 6:25 rather than Doresse (see Saying 36).
 
@@ -653,6 +656,53 @@ Shadid's ٤٤ (scan 182, printed page 181).
 ### Other readings
 
 - **39أ:** «مفاتيح العلم» for ⲛ̄ϣⲁϣⲧ ⲛ̄ⲧⲅⲛⲱⲥⲓⲥ; Doresse "keys of knowledge". This translation uses Van Dyck's «المعرفة» (Luke 11:52).
+
+## Saying 40
+
+Shadid's ٤٥ (scan 182, printed page 181).
+
+### Evidence for Doresse
+
+- **40ب:** «ولم تتقوَّ:» ("and it did not grow strong:") puts the stative ⲉⲥⲧⲁϫⲣⲏⲩ ⲁⲛ ("it is not made firm") in the past, as Doresse does ("It did not grow strong:"), colon included.
+- **40أ–ب:** Shadid ends a sentence after «خارج الآب.», where Doresse has a full stop too; in the Coptic, 40ب continues with ⲁⲩⲱ ("and").
+
+### Other readings
+
+- **40أ:** «زُرِعَت كرمةٌ» ("a vine was planted") is passive, like Doresse ("was planted"), for the impersonal ⲁⲩⲧⲟϭⲥ ("they planted it"). «كرمة» drops ⲃⲉ ("shoot"), which Doresse keeps ("vine shoot") and this translation renders «فرع».
+- **40ب:** «سوف تُقتلَع حتى جذورها» ("it will be uprooted down to its roots") for ϩⲁⲧⲉⲥⲛⲟⲩⲛⲉ (singular, "by its root"); Doresse has "from the root".
+- **40ب:** «وتفنى» ("and it will perish") is intransitive, as Doresse is ("it will perish") and as ⲛ̄ⲥⲧⲁⲕⲟ is; this translation chose the passive «وتُدمَّر».
+- **40أ:** «خارج الآب» is the same as this translation.
+
+## Saying 41
+
+Shadid's ٤٦ (scan 182, printed page 181).
+
+### Evidence for Doresse
+
+- **41ب:** «[حتى] القليل الذي له» ("[even] the little he has") brackets "even", as Doresse does ("<even> the little he has"). The Coptic has the word: ⲕⲉ in ⲡⲕⲉϣⲏⲙ, so the bracket marks Doresse's caution, not an addition to the Coptic.
+- **41ب:** «لكن مَنْ ليس له» ("but he who has not"); Doresse has "But from him who has not". The Coptic has ⲁⲩⲱ ("and").
+- **41ب:** «يؤخذ منه!» ends with an exclamation mark, as Doresse does ("taken away!").
+
+### Other readings
+
+- **41أ:** «مَنْ له في يده، يُعطى» ("he who has in his hand will be given"). Doresse brackets "<more>" here ("To him who has in his hand, <more> will be given"); Shadid leaves it out, as does the Coptic ⲥⲉⲛⲁϯ ⲛⲁϥ ("they will give to him").
+- **41أ–ب:** «يُعطى», «يؤخذ» are passive, like Doresse and Van Dyck's Matthew 13:12, for the impersonal ⲥⲉ‑ ("they"). Present tense, where the Coptic has the future ⲛⲁ‑.
+- **41أ–ب:** «مَنْ له» / «مَنْ ليس له» for ⲡⲉⲧⲉⲩⲛⲧⲁϥ / ⲡⲉⲧⲉⲙⲛ̄ⲧⲁϥ, with no object, as in this translation.
+
+## Saying 42
+
+Shadid's ٤٧ (scan 182, printed page 181).
+
+### Evidence for Doresse
+
+- **42:** «كونوا، أنتم، [مثل] عابرين!» ("be, you, [like] passers-by!") brackets "like", as Doresse does ("You must be <as> passers-by!"), and ends with his exclamation mark. The Coptic ϣⲱⲡⲉ ⲉⲧⲉⲧⲛ̄ⲣ̄ⲡⲁⲣⲁⲅⲉ ("become, passing by") has neither.
+
+### Other readings
+
+- **42:** «أنتم» spells out the "you" of the circumstantial ⲉⲧⲉⲧⲛ̄‑; Doresse has "You must be".
+- **42:** «كونوا» ("be") for ϣⲱⲡⲉ ("become"); Doresse has "be". This translation has «صيروا».
+- **42:** «عابرين» for ⲣ̄ⲡⲁⲣⲁⲅⲉ ("pass by"). This translation adopted the word from Shadid.
+- **42:** A footnote calls this the shortest passage in the gospel and reads it as urging people to be like strangers or travellers passing through the world.
 
 ## To do
 
