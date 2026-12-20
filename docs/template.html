@@ -169,9 +169,18 @@ for (const v of DATA) {
     }
   });
   const texts = v.segs.map(s => s.a);
+  // Lam + alef must sit in one span to form the لا ligature (a ZWJ between them breaks it),
+  // so for display a trailing lam moves into the next span: الْ|آبِ is shown as ا|لْآبِ.
   v.segs.forEach((s, si) => {
     const next = v.segs[si + 1];
-    if (next && next.j && JOINS_NEXT.test(lastLetter(s.a)) && /^[\u0621-\u064a]/.test(next.a)) {
+    const m = texts[si].match(/^(.*[^\u064b-\u0652\u0670].*?)(ل[\u064b-\u0652\u0670]*)$/);
+    if (next && next.j && m && /^[اآأإ]/.test(texts[si + 1])) {
+      texts[si] = m[1]; texts[si + 1] = m[2] + texts[si + 1];
+    }
+  });
+  v.segs.forEach((s, si) => {
+    const next = v.segs[si + 1];
+    if (next && next.j && JOINS_NEXT.test(lastLetter(texts[si])) && /^[\u0621-\u064a]/.test(texts[si + 1])) {
       texts[si] += ZWJ; texts[si + 1] = ZWJ + texts[si + 1];
     }
   });

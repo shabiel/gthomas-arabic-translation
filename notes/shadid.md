@@ -27,6 +27,7 @@ His likely source is Doresse's French translation (1959): Shadid uses Doresse's 
 - 11 (Shadid ١١–١٢): «لكن الذين هم أموات», «اليوم، تأكلون أشياء ميتة», «[لكن]» and the reordered «اثنين … وأنتم واحد» all follow Doresse's English (see Saying 11).
 - 12 (Shadid ١٣): «[إذاك] الأكبر», «حيثما تذهبون» and «السماء كما الأرض»: Doresse "(then) be the great(est)", "Wherever you go" and "heaven as well as earth" (see Saying 12).
 - 13 (Shadid ١٤): «النبع الفوّار الذي فيّ والذي…», «رجلاً حكيماً وفيلسوفاً» and «ثم … وتنحّى جانباً»: Doresse "which is mine and which…", "a wise man and a philosopher" and "Then he took him aside" (see Saying 13).
+- 14 (Shadid ١٥): «في تلك المواضع», «وتجوبون الأرياف», «لأرواحكم!» and «ذاك ما يدنّسكم!»: Doresse "in those places", "travel over the country", "souls!" and "it is that which will defile you!" (see Saying 14).
 - 24 (Shadid ٢٩): «قال له», «إذا وُجِدَ نورٌ», «مخلوق نوراني», «إذاك» and the bracketed «[لأنه]»: all as in Doresse's English (see Saying 24).
 - 25 (Shadid ٣٠): «إسهرْ عليه»: Doresse "watch over him", the same verb as 10ب (see Saying 25).
 - 26 (Shadid ٣١): «لا تراها!» and the repeated «العارضة التي في عينك» in 26ج: Doresse "thou seest not!" and "the beam that is in thine own eye" (see Saying 26).
@@ -44,6 +45,9 @@ His likely source is Doresse's French translation (1959): Shadid uses Doresse's 
 - 40 (Shadid ٤٥): «ولم تتقوَّ:» ("it did not grow strong:"), past tense and colon included: Doresse "It did not grow strong:" (see Saying 40).
 - 41 (Shadid ٤٦): the bracketed «[حتى]», «لكن» and the closing «!»: Doresse "<even>", "But" and "!" (see Saying 41).
 - 42 (Shadid ٤٧): the bracketed «[مثل]» and the closing «!»: Doresse "<as>" and "!" (see Saying 42).
+- 43 (Shadid ٤٨): «أنتَ الذي تقول», the question «ألا تعرفون», the colon after «اليهود» and the closing «!»: as in Doresse's English (see Saying 43).
+- 44 (Shadid ٤٩): the perfect «جدّف» and the colon before «إنما»: Doresse "has blasphemed" and ":" (see Saying 44).
+- 45 (Shadid ٥٠): «ويزرع أشياء شريرة» ("and he sows evil things") for ⲛ̄ϥϫⲱ ("and he says"), plus the dashes, «[أشياء]», «لأنها [أشياء] شريرة [ما]» and «!»: all as in Doresse's English (see Saying 45).
 - 35 (Shadid ٤٠): «ويعتدي عليه» and the bracketed «[فقط]»: Doresse "do him violence" and "<only>" (see Saying 35).
 - 36 (Shadid ٤١): «لا تهتمّوا … بما ستلبسون» follows Van Dyck's Matthew 6:25 rather than Doresse (see Saying 36).
 
@@ -330,6 +334,27 @@ The OCR text is garbled in 13ب–د (Peter's answer, the start of Matthew's, an
 - **13ز:** «وعندما عاد توما نحو رفاقه» ("returned"); Doresse "came back", Guillaumont *revint*. The Coptic ⲉⲓ is "came".
 - **13ح:** «تتناولون حجارةً وتقذفونني بها» ("take up stones and pelt me with them"); Doresse "take up stones and throw them at me".
 - **13ح:** «واحدة من الكلمات»: Doresse has "<a single> one", with brackets; the OCR is garbled here, so check whether Shadid brackets it too.
+
+## Saying 14
+
+Shadid's ١٥ (scan 177, printed page 176).
+
+### Evidence for Doresse
+
+- **14هـ:** «مَنْ هم مرضى في تلك المواضع» ("those who are sick in those places"); Doresse has "those who are ill in those places". The Coptic ⲛⲉⲧϣⲱⲛⲉ ⲛ̄ϩⲏⲧⲟⲩ is "the sick among them".
+- **14د:** «وتجوبون الأرياف» ("and roam the countryside"); Doresse has "and travel over the country". The Coptic ⲛ̄ⲧⲉⲧⲙ̄ⲙⲟⲟϣⲉ ϩⲛ̄ⲛ̄ⲭⲱⲣⲁ is "and walk in the regions" (plural).
+- **14ج:** «ترتكبون شراً لأرواحكم!» ends with Doresse's exclamation mark ("to your souls!").
+- **14ز:** «بل ما يخرج من فمكم، ذاك ما يدنّسكم!» ("but what comes out of your mouth, that is what defiles you!"); Doresse has "but what comes out of your mouth, it is that which will defile you!".
+
+### Other readings
+
+- **14أ–د:** «عندما» ("when") for the conditional ⲉⲧⲉⲧⲛ̄ϣⲁⲛ‑, as Doresse's "When"; this translation has «إن».
+- **14ب:** «يدينونكم» ("they condemn you") is active, like the Coptic ⲥⲉⲛⲁⲣ̄ⲕⲁⲧⲁⲕⲣⲓⲛⲉ ⲙ̄ⲙⲱⲧⲛ̄ ("they will condemn you"); Doresse's English has the passive "you will be condemned". The French may have an impersonal *on*. To check.
+- **14د:** «كُلوا ما يضعونه أمامكم» ("eat what they set before you") is active, like ⲡⲉⲧⲟⲩⲛⲁⲕⲁⲁϥ; Doresse has "what is put before you".
+- **14أ:** «تسبّبون لأنفسكم خطيئة» ("you cause sin for yourselves") for ϫⲡⲟ ("beget"); Doresse has "beget".
+- **14أ–ز:** Shadid's verbs are present («تسبّبون», «يدنّسكم»), where the Coptic and Doresse have the future.
+- **14هـ:** «أَشفوهم» is printed with a hamza and fatha, as if from form IV; the imperative of شفى is «اِشفوهم». This translation adopted his «أَشْفُوهُمْ».
+- **14و–ز:** «يدنّس» for ϫⲱϩⲙ̄ ("defile"); this translation has «ينجّس» (Van Dyck, Matthew 15:11).
 
 ## Saying 24
 
@@ -704,7 +729,68 @@ Shadid's ٤٧ (scan 182, printed page 181).
 - **42:** «عابرين» for ⲣ̄ⲡⲁⲣⲁⲅⲉ ("pass by"). This translation adopted the word from Shadid.
 - **42:** A footnote calls this the shortest passage in the gospel and reads it as urging people to be like strangers or travellers passing through the world.
 
+## Saying 43
+
+Shadid's ٤٨ (scan 182, printed page 181).
+
+### Evidence for Doresse
+
+- **43أ:** «مَنْ أنتَ، أنتَ الذي تقول لنا هذه الأشياء؟» ("who are you, you who tell us these things?") makes the circumstantial ⲉⲕϫⲱ a relative clause, as Doresse does ("Who art thou, who tellest us these things?").
+- **43ب:** «ألا تعرفون مَنْ أنا؟» is a question, as in Doresse ("do you not recognise who I am?"). ⲛ̄ⲧⲉⲧⲛ̄ⲉⲓⲙⲉ ⲁⲛ can be read either way; this translation takes it as a statement.
+- **43ج:** «أشبه باليهود:» ends in a colon where Doresse has one ("like the Jews:") and the Coptic has ϫⲉ ("for"). The saying closes with «!», as in Doresse ("tree!").
+
+### Other readings
+
+- **43ج:** «أصبحتم، أنفسكم» ("you have become, yourselves") for the emphatic ⲛ̄ⲧⲱⲧⲛ̄; Doresse has "you yourselves have become".
+- **43ج:** «ثمرها» for ⲡⲉϥⲕⲁⲣⲡⲟⲥ ("its fruit"), where Doresse's English has "the fruit". This translation also has «ثمرها».
+- **43ب:** «بالأشياء التي أقولها لكم» ("by the things I say to you") is present, like ⲉϯϫⲱ and Doresse ("the things that I tell you").
+- **43:** A footnote reads the passage as being about recognizing the teacher's true identity and his authority.
+
+## Saying 44
+
+Shadid's ٤٩ (scan 182, printed page 181).
+
+### Evidence for Doresse
+
+- **44ب–ج:** «ومَنْ جدّف على الابن، يُغفَر له: إنما الذي جدّف…» puts a colon before "but", as Doresse does ("will be forgiven: but he who"). The Coptic has ⲇⲉ ("but") and no break.
+- **44أ–ج:** «جدّف» is past, like Doresse's perfect "has blasphemed"; SCRIPTORIUM reads ⲡⲉⲧⲁϫⲉⲟⲩⲁ as future. Weak on its own, since Van Dyck's Luke 12:10 also has «مَنْ جَدَّفَ», and this translation keeps «جدّف».
+
+### Other readings
+
+- **44:** «يُغفَر له» / «لا يُغفَر له» are present, where the Coptic ⲥⲉⲛⲁⲕⲱ ⲉⲃⲟⲗ and Doresse ("will be forgiven") are future.
+- **44ج:** «على الأرض ولا في السماء» ("on earth nor in heaven") drops the first «لا» of ⲟⲩⲧⲉ … ⲟⲩⲧⲉ; Doresse has "either on earth or in heaven".
+
+## Saying 45
+
+Shadid's ٥٠ (scan 183, printed page 182).
+
+### Textual reading
+
+- **45هـ:** «ويزرع أشياء شريرة» ("and he sows evil things"). Doresse has "and from them he sows evil".
+  The Coptic is ⲁⲩⲱ ⲛ̄ϥϫⲱ ⲛ̄ϩⲛ̄ⲡⲟⲛⲏⲣⲟⲛ ("and he says evil things"), with ϫⲱ "say", not ϫⲟ "sow".
+  So Shadid copies Doresse's early reading, as in sayings 24, 28, 29 and 37.
+
+### Evidence for Doresse
+
+- **45هـ:** «من مخزنه الفاسد — الموجود في قلبه — [أشياء] شريرة» sets off the relative clause with dashes and brackets "things", as Doresse does ("out of his wicked barn—which is in his heart—evil {things}").
+- **45و:** «لأنها [أشياء] شريرة [ما] يسحبه من تطرُّف قلبه» ("because they are evil [things] [that] he draws from the excess of his heart") has both of Doresse's brackets ("because <they are> evil <things that> he brings out of the abundance of his heart").
+- **45ج:** «فهي لا تُعطي ثمراً!» ends with Doresse's exclamation mark ("they do not give fruit!").
+- **45د:** «ما هو صالح» ("what is good"); Doresse has "what is good". The Coptic ⲟⲩⲁⲅⲁⲑⲟⲛ is "a good (thing)".
+- **45هـ:** «لكن رجلاً فاسداً» ("but a corrupt man"); Doresse has "but a wicked man". The Coptic has no "but".
+
+### Other readings
+
+- **45ب:** «ولا يُقطَف تين من شجرة الزعرور» ("figs are not picked from the hawthorn tree") for ⲥⲣ̄ϭⲁⲙⲟⲩⲗ ("camel-thorn", *Alhagi*, Arabic «العاقول» or «شوك الجمل»).
+  Doresse's English has only "thorns" (and "thistles" for ϣⲟⲛⲧⲉ in 45أ, the reverse of the Coptic order); Van Dyck's Matthew 7:16 has «الحسك».
+  «الزعرور» (*Crataegus*, common in the Levant) may render a plant name in Doresse's French, perhaps *aubépine*. To check.
+  The hawthorn bears edible fruit, which sits badly with «فهي لا تُعطي ثمراً»; camel-thorn does not.
+- **45أ:** «لا يُجنى عنب من الأشواك» for ϣⲟⲛⲧⲉ ("thorns"); this translation has «الشوك».
+- **45د–هـ:** «يسحب» ("draws, pulls") for ⲉⲓⲛⲉ ⲉⲃⲟⲗ ("bring out"); Doresse has "brings out", Van Dyck «يُخرِج», as this translation now has.
+- **45د–هـ:** «رجلاً صالحاً» / «رجلاً فاسداً» for ⲣ̄ⲣⲱⲙⲉ; this translation has «إنسان», as in 24ج.
+- **45هـ:** «رجلاً فاسداً» ("a corrupt man") for ⲕⲁⲕⲟⲥ and «مخزنه الفاسد» for ⲉⲑⲟⲟⲩ use one word for two Coptic ones; this translation keeps three apart: ⲕⲁⲕⲟⲥ «رديء», ⲉⲑⲟⲟⲩ «السيّئ», ⲡⲟⲛⲏⲣⲟⲛ «شرير».
+- **45و:** «تطرُّف قلبه» ("the excess of his heart") for ϩⲟⲩⲟ; Doresse has "abundance". «تطرّف» keeps the sense of "excess" but reads oddly; this translation has «فيض».
+
 ## To do
 
-- Borrow Doresse's French (1959) on archive.org and check: saying 54 as his 59; 3أ «يستميلونكم»; 3د «يعرفونكم»; 3هـ «عُري»; 4أ «المثقل بالأيام» and «يتأخر»; 4ب «فسوف يبدو أن»; 2ج «العالم»; 7 «ملعون» and «بحيث»; 8 ⲭⲱⲣⲓⲥ ϩⲓⲥⲉ («من دون تردّد»), ⲉⲛⲁⲛⲟⲩϥ («ممتازة») and ⲣ̄ⲣⲙⲛ̄ϩⲏⲧ («حكيماً»); 9 whether the French has the thorns sentence (the English does) and how it renders ⲉϩⲣⲁⲓ̈ ⲉⲧⲡⲉ; 24 whether the French has "ask" or "know" for ϣⲓⲛⲉ («أن نسأل في شأنه»); 25 whether the French brackets the preposition in «كما [على] بؤبؤ عينك»; 27 whether the French has *faire du sabbat le [vrai] sabbat* («تقيموا من السبت») and *jeûner au monde* («في العالم»); 39 whether the French brackets the word supplied in «[يدخلون]».
+- Borrow Doresse's French (1959) on archive.org and check: saying 54 as his 59; 3أ «يستميلونكم»; 3د «يعرفونكم»; 3هـ «عُري»; 4أ «المثقل بالأيام» and «يتأخر»; 4ب «فسوف يبدو أن»; 2ج «العالم»; 7 «ملعون» and «بحيث»; 8 ⲭⲱⲣⲓⲥ ϩⲓⲥⲉ («من دون تردّد»), ⲉⲛⲁⲛⲟⲩϥ («ممتازة») and ⲣ̄ⲣⲙⲛ̄ϩⲏⲧ («حكيماً»); 9 whether the French has the thorns sentence (the English does) and how it renders ⲉϩⲣⲁⲓ̈ ⲉⲧⲡⲉ; 45 whether the French names a plant (*aubépine*?) for «الزعرور»; 14 whether the French has an impersonal *on vous condamnera* («يدينونكم»); 24 whether the French has "ask" or "know" for ϣⲓⲛⲉ («أن نسأل في شأنه»); 25 whether the French brackets the preposition in «كما [على] بؤبؤ عينك»; 27 whether the French has *faire du sabbat le [vrai] sabbat* («تقيموا من السبت») and *jeûner au monde* («في العالم»); 39 whether the French brackets the word supplied in «[يدخلون]».
 - If the French does not settle it, check Ménard (1975), Leloup (1986), and the 1959 English edition by Guillaumont et al., especially at «عُري» (3هـ), «فيه» (3أ–ب), «يستميلونكم» (3أ) and «فسوف يبدو أن» (4ب).
